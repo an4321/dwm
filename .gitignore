@@ -1,0 +1,5 @@
+*.o
+dwm
+core
+*~
+config.h
